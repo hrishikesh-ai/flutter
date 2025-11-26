@@ -1,0 +1,35 @@
+# Build artifacts
+.dart_tool/
+.flutter-plugins-dependencies
+.flutter-plugins
+.packages
+build/
+*.iml
+*.lock
+
+# IDE and OS specific files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Platform-specific build outputs
+android/app/build/
+ios/Runner.xcworkspace/xcuserdata/
+ios/Flutter/Generated.xcconfig
+ios/.symlinks/
+ios/Pods/
+ios/.build/
+windows/flutter/generated_plugin_registrant.cc
+windows/flutter/generated_plugin_registrant.h
+windows/flutter/CMakeLists.txt
+linux/flutter/generated_plugin_registrant.cc
+linux/flutter/generated_plugin_registrant.h
+linux/flutter/CMakeLists.txt
+macos/Flutter/GeneratedPluginRegistrant.swift
+macos/Flutter/ephemeral/
+android
+
+# Other generated files
+generated/
+lib/generated_plugin_registrant.dart
